@@ -36,6 +36,18 @@ An installation uses **one controller, mA or mB**, with displays and supported
 modules on its RS485 network. Both controller projects share the same machine
 logic; available onboard I/O differs by board.
 
+## External Modbus devices
+
+Supported module adapters live in [Comp-Modbus / devices](https://github.com/esp-rollerbaan/Comp-Modbus/tree/main/devices).
+
+| Device | Purpose |
+| --- | --- |
+| [Waveshare Modbus RTU Analog Output 8CH (B)](https://github.com/esp-rollerbaan/Comp-Modbus/tree/main/devices/Waveshare/AnalogOutput8CHB) | Eight 0–10 V output channels for analog drive speed references |
+| [Waveshare Modbus RTU Relay (D)](https://github.com/esp-rollerbaan/Comp-Modbus/tree/main/devices/Waveshare/RelayD) | External relay outputs and digital inputs, with configurable channel modes |
+
+Modules are selected for the installation's drive profile. Onboard controller I/O
+and external relay channels can also provide water and slope functions.
+
 ## Reusable components
 
 | Repository | Responsibility |
